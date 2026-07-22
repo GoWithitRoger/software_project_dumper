@@ -5,8 +5,7 @@
   "main": "python-dumper-script.js",
   "type": "module",
   "scripts": {
-    "start": "node python-dumper-script.js",
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "start": "node python-dumper-script.js"
   },
   "keywords": [
     "python",
